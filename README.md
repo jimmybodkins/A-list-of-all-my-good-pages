@@ -12,6 +12,6 @@
   
  https://jimmybodkins.github.io/Eaglercraft-1.8x-mobile/ - Eaglercraft 1.8x mobile offline edition.
  
- https://farriesryan-eng.github.io/Eaglercraft-26.2/ - Eaglercraft 26.2 mobile.
+  - Eaglercraft 26.2 mobile.
  
- https://farriesryan-eng.github.io/exeplays-game/ - Bedwars 2D mobile(with online hosting).
+ https://jimmybodkins.github.io/exeplays-game/ - Bedwars 2D mobile(with online hosting).
